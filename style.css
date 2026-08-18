@@ -1,0 +1,98 @@
+*{
+    color:black;
+}
+#logo {
+    width: 100px;
+    height: 100px;
+    display: inline-block;
+    vertical-align: middle;
+    margin-left:20px;
+}
+
+ul {
+    display: inline-block;
+    vertical-align: middle;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align:center;
+    padding-right: 410px;
+    
+}
+
+li {
+    display: inline;
+    padding:5px;
+    margin-right: 280px;
+    margin:25px;
+    
+}
+
+a{
+    text-decoration: none;
+}
+
+.div2{
+    text-align:center;
+    display:inline;
+    margin-left:280px;
+
+}
+ #user{
+    text-align:right;
+    display:inline-block;
+    border:solid rgb(146, 146, 220) 1px;
+    color:rgb(12, 125, 231);
+    padding:6px 6px 6px 6px;
+    border-radius:20%;
+    height:30px;
+    width:70px;
+    background-color:rgba(12, 125, 231, 0.1)
+    
+ }
+
+ #dpara{
+    font-size:200%;
+    font-weight:20%;
+    color:rgba(0, 0, 0, 0.601);
+    
+    font-family:Georgia, 'Times New Roman', Times, serif;
+
+ }
+
+ h1{
+    color:rgb(12, 125, 231);
+ }
+ 
+
+ button{
+    background-color:rgb(12,125,231);
+    height:55px;
+    width:200px;
+    padding:5px;
+    border:1px rgba(12, 125, 231, 0.903);
+    color:white;
+    border-radius:20%;
+    
+ }
+
+.divh1 {
+    width: 45vw;
+    display: inline-block;
+}
+
+.divh2 {
+    width: 45vw;
+    display: inline-block;
+
+}
+.divh2 img{
+    width:70%;
+    
+    padding-left:20px
+}
+
+.nav{
+    padding-bottom:10px;
+
+}
